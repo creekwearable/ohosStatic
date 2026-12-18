@@ -4,11 +4,11 @@
   "name": "mylibrary",
   "description": "Creek SDK bridge for HarmonyOS",
   "dist-tags": {
-    "latest": "1.1.8"
+    "latest": "1.1.9"
   },
   "time": {
     "created": "2026-12-10T09:18:17Z",
-    "modified": "2026-12-18T06:18:35Z",
+    "modified": "2026-12-18T06:38:35Z",
     "1.0.6": "2026-12-10T09:18:17Z",
     "1.0.7": "2026-12-11T07:44:44Z",
     "1.0.8": "2026-12-11T07:58:30Z",
@@ -21,7 +21,8 @@
     "1.1.5": "2026-12-16T07:44:37Z",
     "1.1.6": "2026-12-17T03:53:34Z",
     "1.1.7": "2026-12-18T04:21:05Z",
-    "1.1.8": "2026-12-18T06:18:35Z"
+    "1.1.8": "2026-12-18T06:18:35Z",
+    "1.1.9": "2026-12-18T06:38:35Z"
   },
   "versions": {
     "1.0.6": {
@@ -321,6 +322,29 @@
       "dist": {
         "integrity": "sha512-ZGrYs21zHcQR8s/L+ewY2yS6uQLfXzUjfzxW3E0zFGMnmPgh1knF119VT4XqL0hlsphByfDvvwNLeOb8fF2nDA==",
         "tarball": "https://creekwearable.github.io/ohosStatic/ohpm/repo/mylibrary/1.1.8/mylibrary-1.1.8.har"
+      }
+    },
+    "1.1.9": {
+      "_id": "mylibrary@1.1.9",
+      "_ohpmVersion": "1.0.0",
+      "name": "mylibrary",
+      "version": "1.1.9",
+      "description": "Creek SDK bridge for HarmonyOS",
+      "author": "",
+      "license": "Apache-2.0",
+      "types": "Index.d.ets",
+      "keywords": [
+        "harmonyos",
+        "creek",
+        "sdk"
+      ],
+      "repository": "https://github.com/creekwearable/ohosStatic",
+      "homepage": "https://creekwearable.github.io/ohosStatic",
+      "dependencies": {},
+      "dynamicDependencies": {},
+      "dist": {
+        "integrity": "sha512-ZIcyPKf+7E+nfXtrzNWvmf8hoJ2qxo9OIdd9Ulw7a1i0e6ws85KUqVIuNq5kegTQROjmqxtwxJ/24HYg7FCdyg==",
+        "tarball": "https://creekwearable.github.io/ohosStatic/ohpm/repo/mylibrary/1.1.9/mylibrary-1.1.9.har"
       }
     }
   }
